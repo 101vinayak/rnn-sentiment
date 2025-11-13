@@ -73,7 +73,7 @@ def main():
     plt.close()
     print(f"[ok] Saved {out1}")
 
-    # Identify best & worst by F1 (break ties by Accuracy)
+    # Identify best & worst by F1
     best = leader.iloc[0]
     worst = leader.iloc[-1]
 

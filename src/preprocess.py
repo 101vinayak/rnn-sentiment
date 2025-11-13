@@ -14,11 +14,7 @@ Steps:
 7) Save npz per seq length + vocab.json + stats.json
 
 Usage:
-    python src/preprocess.py \
-        --data_dir data \
-        --output_dir data/processed \
-        --vocab_size 10000 \
-        --seq_lens 25 50 100
+    python src/preprocess.py --data_dir data --output_dir data/processed --vocab_size 10000 --seq_lens 25 50 100
 """
 
 import os

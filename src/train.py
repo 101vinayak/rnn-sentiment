@@ -177,7 +177,7 @@ def train_one(
     # final metrics after last epoch
     final_metrics = evaluate(model, test_loader, device)
 
-    # append summary row to results/metrics.csv (create header if missing)
+    # append summary row to results/metrics.csv
     summary_path = Path(results_dir) / "metrics.csv"
     header = "Model,Activation,Optimizer,Seq Length,Grad Clipping,Accuracy,F1,Epoch Time (s)\n"
 

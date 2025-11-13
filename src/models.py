@@ -31,10 +31,6 @@ class _BaseSequenceClassifier(nn.Module):
       - Optional projection activation (sigmoid/relu/tanh/none)
       - Dropout
       - Linear -> sigmoid (binary)
-    Notes:
-      * RNN/LSTM internal nonlinearity is Tanh; here we expose a *project*
-        activation to match the assignment's 'Activation Function' variation.
-      * Two hidden recurrent layers are controlled via `num_layers=2`.
     """
 
     def __init__(
@@ -180,7 +176,6 @@ def build_model(
     activation: Optional[str] = "relu",
 ) -> nn.Module:
     """
-    Factory for models.
       architecture: 'rnn' | 'lstm' | 'bilstm'
       activation: 'sigmoid' | 'relu' | 'tanh' | None
     """
@@ -199,7 +194,7 @@ def count_parameters(model: nn.Module) -> int:
 
 
 if __name__ == "__main__":
-    # quick smoke test
+    # quick test
     vocab = 10000
     x = torch.randint(0, vocab, (8, 50))  # batch=8, seq=50
 
