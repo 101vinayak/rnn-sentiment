@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ipynb_checkpoints/
+
+# Env
+.venv/
+.env
+
+# Data (raw/processed)
+data/aclImdb_v1.tar.gz
+data/aclImdb/
+data/processed/
+data/*.npz
+*.npz
+
+# Results (keep CSVs, ignore heavy plots/checkpoints)
+results/hardware.json
+
+# OS/Editor
+.DS_Store
+*.swp
+
+# Model artifacts
+*.pt
+*.pth
+
